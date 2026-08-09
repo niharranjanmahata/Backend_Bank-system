@@ -25,7 +25,8 @@ A secure and scalable backend application for managing banking operations such a
 - JavaScript
 - REST API
 
-⚙️ Installation
+##⚙️ Installation
+
 Clone the repository:
 git clone <your-repository-url>
 cd backend-ledger
@@ -41,7 +42,8 @@ REFRESH_TOKEN=""
 
 
 
-🔒 Environment Variables
+##🔒Environment Variables
+
 Sensitive information such as database credentials and JWT secrets should be stored in .env  .
 📌 API Modules
 Authentication
