@@ -25,7 +25,7 @@ A secure and scalable backend application for managing banking operations such a
 - JavaScript
 - REST API
 
-##⚙️ Installation
+## ⚙️ Installation
 
 Clone the repository:
 - git clone <https://github.com/niharranjanmahata/Backend_Bank-system.git>
@@ -41,7 +41,7 @@ Clone the repository:
 
 
 
-##🔒Environment Variables
+## 🔒Environment Variables
 
 Sensitive information such as database credentials and JWT secrets should be stored in .env  .
 - 📌 API Modules
