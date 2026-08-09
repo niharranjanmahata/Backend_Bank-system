@@ -29,9 +29,9 @@ A secure and scalable backend application for managing banking operations such a
 
 Clone the repository:
 - git clone <https://github.com/niharranjanmahata/Backend_Bank-system.git>
-###Install dependencies:
+### Install dependencies:
 - npm install
-###Create a .env file and add environment variables:
+### Create a .env file and add environment variables:
 - MONGODB_URI=""
 - JWT_SECRET=""
 - EMAIL_USER=""
